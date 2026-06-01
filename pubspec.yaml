@@ -36,7 +36,7 @@ dependencies:
 
   # ── Media ─────────────────────────────────────────────────────────────────────
   image_picker: ^1.1.2
-  image: ^4.3.0
+  image: ^4.9.1
 
   # ── Local notifications ────────────────────────────────────────────────────────
   flutter_local_notifications: ^18.0.1
