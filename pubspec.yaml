@@ -47,7 +47,7 @@ dependencies:
   connectivity_plus: ^6.1.4
 
   # ── Local file storage ────────────────────────────────────────────────────────
-  path_provider: ^2.1.5
+  path_provider: ^2.1.6
 
   # ── Typography ────────────────────────────────────────────────────────────────
   google_fonts: ^6.2.1
