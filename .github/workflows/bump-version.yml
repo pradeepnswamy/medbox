@@ -28,7 +28,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Use a PAT or the default GITHUB_TOKEN — either works for pushing
           # to the same repo when branch protection does not require a PR.
