@@ -50,7 +50,7 @@ dependencies:
   path_provider: ^2.1.5
 
   # ── Typography ────────────────────────────────────────────────────────────────
-  google_fonts: ^6.2.1
+  google_fonts: ^8.2.1
 
 dev_dependencies:
   flutter_test:
